@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --color-apple: #d4d99b;
+}
+
+input[type="text"],
+input[type="file"],
+select,
+textarea {
+  @apply w-full rounded-xl border border-gray-300 p-3 appearance-none;
+}
+
+input[type="file"]:required:invalid {
+  @apply text-gray-300 cursor-pointer;
+}
+
+input::placeholder,
+textarea::placeholder {
+  @apply text-gray-300;
+}
+
+input[type="checkbox"] {
+  @apply border-gray-300 w-4.5 h-4.5 text-blue-600 bg-gray-100 rounded-sm focus:ring-blue-500 cursor-pointer;
+}
+
+select {
+  @apply cursor-pointer;
+  background-image: url("/images/chev-down.svg");
+  background-repeat: no-repeat;
+  background-position-x: right 8px;
+  background-position-y: 50%;
+  background-size: 16px;
+}
+
+select:required:invalid {
+  @apply text-gray-300;
+}
+
+select option {
+  @apply text-black;
+}
+
+button.form {
+  @apply bg-black rounded-xl w-full text-white h-12 cursor-pointer transition-all font-bold;
+}
+
+button:hover {
+  @apply opacity-90;
+}
+
+.bg-hero-img {
+  background: var(--color-apple) url("/images/alma-hero-bg.png") no-repeat
+    left/contain;
+}
+
+.bg-apple-gradient {
+  background: url("/images/gradient-apple.svg") no-repeat left/contain;
+}

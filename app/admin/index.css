@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+.search-input {
+  @apply !pl-10 !py-2 !rounded-lg;
+  background: url("/images/search-icon.svg");
+  background-position: 6px 50%;
+  background-repeat: no-repeat;
+}
+
+.pagination button {
+  @apply w-6 h-6 cursor-pointer text-xs;
+}
+
+.pagination button:hover,
+.pagination button.active {
+  @apply border rounded-xs;
+}
+
+.pagination button[disabled] {
+  @apply text-gray-300 pointer-events-none;
+}
+
+table {
+  @apply w-full border border-separate border-spacing-0 rounded-2xl border-gray-300;
+}
+
+table th {
+  @apply p-4 text-left border-b border-gray-300;
+}
+
+table td {
+  @apply p-4 border-t border-gray-300;
+}
